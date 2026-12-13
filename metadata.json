@@ -1,0 +1,8 @@
+{
+  "name": "Travelerspapua",
+  "description": "Operator tour, open trip Raja Ampat, dan pusat informasi update terbaru untuk menjelajahi surga kecil yang berada di Papua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
